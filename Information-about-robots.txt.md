@@ -19,10 +19,10 @@ It is important to check if the crawler executed is allowed (some restrictions a
 The wp2 list of platforms document contains a column (V) where you can check if the platform can be crawled.  The possibilities are:
 
 * Green color: the platforms can be crawled.
-> * Restriction means that there are other restrictions but not for the content we want to crawl.
-* * Ok means that there is no restrictions for any crawler
+ * Restriction means that there are other restrictions but not for the content we want to crawl.
+ * Ok means that there is no restrictions for any crawler
 * Yellow color: pending to define.
-* * Don’t know means that there is no information or there is no robots.txt file.
+ * Don’t know means that there is no information or there is no robots.txt file.
 
 ## Blocking all the content
 All the crawlers are blocked. None can extract content. The file will contains:
@@ -54,12 +54,12 @@ All crawlers can access all the content. The “Disallow” field should show no
 * [Natural history museum of london website](https://www.nhm.ac.uk/take-part/citizen-science.html) contains the restriction “Disallow: /*.pdf”. All the “.pdf” files are stored in the “Resources” descriptor.
 * [Citizen science center Zurich website](https://lab.citizenscience.ch/en/discover) and IRIS association website, add the string “?robots=1” to the URL when writing “robots.txt”. 
 * The following list of websites does not have robots.txt or don’t open it. 
-* * [Idereen Wetenschapper](https://www.iedereenwetenschapper.be/)
-* * [EU citizen science platform](https://eu-citizen.science/)
-* * [Citizen Science Germany](http://www.citizen-science-germany.de/)
-* * [Ireland Environmental protection agency](http://www.epa.ie/)
-* * [ZAMG](https://medborgarforskning.se/lankar/)
-* * [Scotland's environment](https://www.environment.gov.scot/)
-* * [Zooniverse](https://www.zooniverse.org/)
-* * [Instant wild](https://instantwild.zsl.org/)
-* * [Environment Live’s Citizen Science portal](https://environmentlive.unep.org/)
+ * [Idereen Wetenschapper](https://www.iedereenwetenschapper.be/)
+ * [EU citizen science platform](https://eu-citizen.science/)
+ * [Citizen Science Germany](http://www.citizen-science-germany.de/)
+ * [Ireland Environmental protection agency](http://www.epa.ie/)
+ * [ZAMG](https://medborgarforskning.se/lankar/)
+ * [Scotland's environment](https://www.environment.gov.scot/)
+ * [Zooniverse](https://www.zooniverse.org/)
+ * [Instant wild](https://instantwild.zsl.org/)
+ * [Environment Live’s Citizen Science portal](https://environmentlive.unep.org/)
