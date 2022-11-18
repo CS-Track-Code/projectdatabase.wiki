@@ -16,13 +16,7 @@ The structure of the document is a list of crawlers and the blocking information
 
 It is important to check if the crawler executed is allowed (some restrictions are for google crawler only). The information “User-agent: *” means all the crawlers.
 
-The wp2 list of platforms document contains a column (V) where you can check if the platform can be crawled.  The possibilities are:
-
-* Green color: the platforms can be crawled.
- - Restriction means that there are other restrictions but not for the content we want to crawl.
- - Ok means that there is no restrictions for any crawler
-* Yellow color: pending to define.
- - Don’t know means that there is no information or there is no robots.txt file.
+The [List of websites with CS projects information document](https://zenodo.org/record/7310295#.Y3de8HaZNPY) contains a list of platforms.
 
 ## Blocking all the content
 All the crawlers are blocked. None can extract content. The file will contains:
