@@ -1,0 +1,1 @@
+Two of the requirements defined for the database required allow database data exploration. For this reason and in order to facilitate other's data exploration, we used [Metabase](https://www.metabase.com/) data exploration tool. All the information related to the tool and how to explore the data [is in this repository](https://zenodo.org/record/7334171#.Y3dvy3aZOUk).
