@@ -14,7 +14,7 @@ After our analysis regarding  the comparison (see below) of types of databases, 
 * Accept queries: SQL language is supported
 * Consulted and filled: Consulted is easy. Queries and joins can be implemented. Filled is easy when tables and columns are defined. ACID integrity is supported.
 
-**NoSQL: **
+**NoSQL:**
 
 Data grow:
 * Large volumes of structured, semi-structured, and unstructured data
@@ -30,8 +30,7 @@ Data grow:
 * Expected entries: First year: 500 entries in the DB. Second year: 1000 entries in the DB. Third year: 2000 entries in the DB.
 * Thus, the DB must be able to grow horizontally (new categories) and vertically (new entries). 
 
-2. The DB must include meaningful categories covering the needs of the project (need of defining a metadata format accordingly)
-* Initial categories identified:
+2. The DB must include meaningful categories covering the needs of the project (need of defining a metadata format accordingly). Initial categories identified:
  - ID
  - Name of the project
  - Project Topic
