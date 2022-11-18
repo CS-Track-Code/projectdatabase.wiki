@@ -19,7 +19,7 @@ It is important to check if the crawler executed is allowed (some restrictions a
 The wp2 list of platforms document contains a column (V) where you can check if the platform can be crawled.  The possibilities are:
 
 * Green color: the platforms can be crawled.
-* * Restriction means that there are other restrictions but not for the content we want to crawl.
+> * Restriction means that there are other restrictions but not for the content we want to crawl.
 * * Ok means that there is no restrictions for any crawler
 * Yellow color: pending to define.
 * * Don’t know means that there is no information or there is no robots.txt file.
