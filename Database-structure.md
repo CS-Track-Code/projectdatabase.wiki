@@ -4,3 +4,5 @@ Two documents have been created to define the structure of database:
 * [Database map](https://zenodo.org/record/7333948#.Y3djB3aZOUk): Shows the steps followed to fill each collection in database.
 
 Additionally, in order to know the origin of each platform and more information see [List of websites with CS projects information](https://zenodo.org/record/7310295#.Y3djZnaZOUk).
+
+Notice that the websites collection of data is already in the repository so, database can be created from scratch using the .json file.
