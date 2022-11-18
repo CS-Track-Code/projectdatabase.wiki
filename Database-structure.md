@@ -5,4 +5,4 @@ Two documents have been created to define the structure of database:
 
 Additionally, in order to know the origin of each platform and more information see [List of websites with CS projects information](https://zenodo.org/record/7310295#.Y3djZnaZOUk).
 
-Notice that the websites collection of data is already in the repository so, database can be created from scratch using the .json file.
+Notice that the websites collection of data (platforms_pla_list) is already in the repository so, database can be created from scratch using the .json file.
